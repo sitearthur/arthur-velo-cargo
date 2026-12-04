@@ -2,8 +2,8 @@
 
 Sistema em **PHP orientado a objetos**, executado **no terminal (console)**, para a VeloCargo Logística & Distribuição. Ele cobre a gestão da frota, os pedidos de frete com rastreabilidade, o motor de precificação com seguros e os relatórios gerenciais.
 
-- **Autor:** _preencha com seu nome_
-- **Disciplina / turma:** _preencha_
+- **Autor:** Arthur Soares Cordeiro
+- **Disciplina / turma:** ANALISE E PROJETO DE SISTEMAS ORIENTADOS A OBJETOS
 
 ---
 
